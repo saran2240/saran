@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>คะแนนสอบนักเรียน</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      background-color: #e0f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #01579b;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #0277bd;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background: white;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    th {
+      background-color: #422ff1;
+      color: white;
+    }
+
+    .stats {
+      width: 200px;
+      margin: 20px auto;
+      border: 1px solid #000;
+      background-color: #fff;
+    }
+
+    .stats caption {
+      background-color: #1976d2;
+      color: white;
+      font-weight: bold;
+      padding: 5px;
+    }
+
+    .stats td {
+      border: 1px solid #999;
+      padding: 8px;
+    }
+
+    footer {
+      text-align: center;
+      background: #0288d1;
+      padding: 10px;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ตารางข้อมูลคะแนนสอบนักเรียนชั้น ม.6</h1>
+  </header>
+
+  <nav>
+    <a href="#">หน้าแรก</a>
+    <a href="#">เกี่ยวกับเรา</a>
+    <a href="#">บริการ</a>
+    <a href="#">ติดต่อเรา</a>
+  </nav>
+
+  <table>
+    <tr>
+      <th>เลขลำดับนักเรียน</th>
+      <th>ชื่อ</th>
+      <th>นามสกุล</th>
+      <th>วิชาที่สอบ</th>
+      <th>คะแนน</th>
+      <th>สถานะ</th>
+    </tr>
+    <tr>
+      <td>001</td>
+      <td>ด.ช.ภาคิน</td>
+      <td>ใจดี</td>
+      <td>คณิตศาสตร์</td>
+      <td>88</td>
+      <td>ผ่าน</td>
+    </tr>
+    <tr>
+      <td>002</td>
+      <td>ด.ญ.ณัฐชา</td>
+      <td>สุขใจ</td>
+      <td>ภาษาอังกฤษ</td>
+      <td>67</td>
+      <td>ผ่าน</td>
+    </tr>
+    <tr>
+      <td>003</td>
+      <td>ด.ญ.ปวีณา</td>
+      <td>พูนสุข</td>
+      <td>วิทยาศาสตร์</td>
+      <td>42</td>
+      <td>ไม่ผ่าน</td>
+    </tr>
+    <tr>
+      <td>004</td>
+      <td>ด.ช.ธีรวัฒน์</td>
+      <td>รุ่งเรือง</td>
+      <td>ภาษาไทย</td>
+      <td>75</td>
+      <td>ผ่าน</td>
+    </tr>
+    <tr>
+      <td>005</td>
+      <td>ด.ญ.สิรินดา</td>
+      <td>รักดี</td>
+      <td>สังคมศึกษา</td>
+      <td>84</td>
+      <td>ผ่าน</td>
+    </tr>
+  </table>
+
+  <table class="stats">
+    <caption>สถิติ</caption>
+    <tr>
+      <td>จำนวนนักเรียนทั้งหมด</td>
+      <td>5 คน</td>
+    </tr>
+    <tr>
+      <td>จำนวนคนที่สอบผ่าน</td>
+      <td>4 คน</td>
+    </tr>
+    <tr>
+      <td>จำนวนที่ไม่ผ่านในการสอบ</td>
+      <td>1 คน</td>
+    </tr>
+  </table>
+
+  <footer>
+    เว็บไซต์ตัวอย่างโดยนักเรียน
+  </footer>
+
+</body>
+</html>
